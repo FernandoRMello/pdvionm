@@ -1,0 +1,2 @@
+This file exists so that the `data` directory will be created when
+extracting the zip. SQLite will create the `dev.sqlite` file at runtime.
