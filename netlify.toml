@@ -1,0 +1,14 @@
+[build]
+  # Netlify should run the build in the frontend directory. The base
+  # property tells Netlify to change into this directory before
+  # executing commands.
+  base    = "frontend"
+  command = "npm run build"
+  publish = "dist"
+
+# You can define environment variables here or via the Netlify UI. Setting
+# VITE_API_URL ensures the frontend sends API requests to the Render
+# backend. Without this the frontend will use relative paths which only
+# work in development.
+[context.production.environment]
+  # VITE_API_URL = "https://your-render-backend.onrender.com"

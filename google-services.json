@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1005135698786",
+    "project_id": "califlower-app",
+    "storage_bucket": "califlower-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1005135698786:android:ab9b64b2c325ad6323aa3b",
+        "android_client_info": {
+          "package_name": "com.califlower.gestao"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCeGaseCXfwJeeGAMVnyQep-JWvH9tNkno"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

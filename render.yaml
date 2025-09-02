@@ -1,0 +1,25 @@
+services:
+  - type: web
+    name: pdv-backend
+    env: node
+    plan: free
+    rootDir: backend
+    buildCommand: "npm install" 
+    buildCommand: "npm install firebase"
+    startCommand: "node src/index.js"
+    envVars:
+      # The port is automatically set by Render; Express will pick up PORT from process.env.PORT
+      - key: FIREBASE_SERVICE_ACCOUNT_JSON
+            apiKey: "AIzaSyApGNXUL8VUUl3fF8aGWAhivZNchs8hJ1E",
+            authDomain: "califlower-app.firebaseapp.com",
+            projectId: "califlower-app",
+            storageBucket: "califlower-app.firebasestorage.app",
+            messagingSenderId: "1005135698786",
+            appId: "1:1005135698786:web:bdf78a4ff123231b23aa3b"
+          };
+
+          // Initialize Firebase
+        const app = initializeApp(firebaseConfig);
+        # Replace the value below with your base64 or JSON string for the service account.
+        # Alternatively, set this environment variable directly in the Render dashboard.
+        value: ""
